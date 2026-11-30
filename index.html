@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calendário de guarda</title>
+<title>Agenda da Julia</title>
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
@@ -136,7 +136,7 @@ h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0 0 8px;font-weight:80
 </head>
 <body>
 <main class="band">
-  <h1>Calendário de guarda</h1>
+  <h1>Agenda da Julia</h1>
 
   <div id="auth">
     <section class="box">
@@ -478,8 +478,8 @@ const sh=$('sh'), shb=$('shb');
 let ek=null, pick=null;
 const site=()=>location.origin;
 function waLink(t){return 'https://wa.me/?text='+encodeURIComponent(t);}
-function waAsk(r){return `Oi! Pedi uma troca no calendário de guarda: ${fmtL.format(parseKey(r.k))}, ficar com ${nmOf(r.w).toLowerCase()}.${r.n?' Motivo: '+r.n+'.':''} Você pode aceitar ou recusar aqui: ${site()}`;}
-function waAns(r){return `${r.st==='ok'?'Aceitei':'Recusei'} a troca de ${fmtL.format(parseKey(r.k))} (ficar com ${nmOf(r.w).toLowerCase()}) no calendário de guarda: ${site()}`;}
+function waAsk(r){return `Oi! Pedi uma troca na Agenda da Julia: ${fmtL.format(parseKey(r.k))}, ficar com ${nmOf(r.w).toLowerCase()}.${r.n?' Motivo: '+r.n+'.':''} Você pode aceitar ou recusar aqui: ${site()}`;}
+function waAns(r){return `${r.st==='ok'?'Aceitei':'Recusei'} a troca de ${fmtL.format(parseKey(r.k))} (ficar com ${nmOf(r.w).toLowerCase()}) na Agenda da Julia: ${site()}`;}
 function doneStep(title,text){
   shb.innerHTML=`<p style="margin:0">${esc(title)}</p><a class="wa" href="${esc(waLink(text))}" target="_blank" rel="noopener">Avisar pelo WhatsApp</a><div class="acts"><button class="ok" id="fin">Concluir</button></div>`;
   $('fin').onclick=closeSheet; $('fin').focus();
